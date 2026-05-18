@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>كس اميره سعيد</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:500px;
+height:500px;
+background:#2563eb;
+filter:blur(180px);
+top:-200px;
+right:-150px;
+opacity:.4;
+z-index:-1;
+}
+
+body::after{
+content:'';
+position:fixed;
+width:400px;
+height:400px;
+background:#7c3aed;
+filter:blur(180px);
+bottom:-200px;
+left:-120px;
+opacity:.4;
+z-index:-1;
+}
+
+nav{
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.3);
+backdrop-filter:blur(15px);
+position:fixed;
+top:0;
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+background:linear-gradient(to right,#38bdf8,#8b5cf6);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.search-box{
+width:300px;
+max-width:100%;
+}
+
+.search-box input{
+width:100%;
+padding:12px 18px;
+border:none;
+outline:none;
+border-radius:14px;
+background:#111827;
+color:white;
+font-size:15px;
+}
+
+.hero{
+padding-top:140px;
+padding-bottom:70px;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.hero h1 span{
+background:linear-gradient(to right,#38bdf8,#8b5cf6);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+color:#cbd5e1;
+font-size:18px;
+}
+
+.container{
+width:90%;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+padding-bottom:70px;
+}
+
+.card{
+background:rgba(17,24,39,.85);
+border:1px solid rgba(255,255,255,.08);
+border-radius:25px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 0 25px rgba(0,0,0,.25);
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.02);
+box-shadow:0 0 35px rgba(56,189,248,.25);
+}
+
+video{
+width:100%;
+height:220px;
+background:black;
+object-fit:cover;
+}
+
+.content{
+padding:20px;
+}
+
+.content h2{
+font-size:22px;
+margin-bottom:10px;
+}
+
+.content p{
+color:#94a3b8;
+line-height:1.8;
+font-size:14px;
+margin-bottom:18px;
+}
+
+.stats{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.likes{
+background:rgba(37,99,235,.15);
+color:#60a5fa;
+padding:8px 14px;
+border-radius:12px;
+font-size:14px;
+font-weight:700;
+}
+
+.views{
+color:#cbd5e1;
+font-size:14px;
+}
+
+footer{
+text-align:center;
+padding:35px;
+border-top:1px solid rgba(255,255,255,.08);
+color:#94a3b8;
+background:rgba(0,0,0,.2);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:38px;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+.search-box{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+كس اميره سعيد
+</div>
+
+<div class="search-box">
+<input type="text" placeholder="ابحث عن فيديو...">
+</div>
+
+</nav>
+
+<section class="hero">
+
+<h1>
+مرحبا بك في <span> كس اميره سعيد  </span>
+</h1>
+
+<p>
+شرموطه الشئون اخت عمرو سعيد اميره سعيد اللبوه تتناك في طيزها و تصرخ في الدور الخامس عماره بجوار كافيه بريك
+</p>
+
+</section>
+
+<section class="container">
+
+<!-- الفيديو الأول -->
+
+<div class="card">
+
+<video controls>
+<source src="video1.mp4" type="video/mp4">
+</video>
+
+<div class="content">
+
+<h2>
+لبوه الشئون اليافطه اميره سعيد تتناك في طيزها جامد
+</h2>
+
+<p>
+اخت عمرو سعيد اللبوه اميره تتفشخ في طيزها و تصرخ
+</p>
+
+<div class="stats">
+
+<div class="likes">
+❤️ 10K Likes
+</div>
+
+<div class="views">
+👁️ 254K Views
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- الفيديو الثاني -->
+
+<div class="card">
+
+<video controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+
+<div class="content">
+
+<h2>
+شرموطه الشئون تنناك قبل ما تتمسك دعاره
+</h2>
+
+<p>
+اللبوه اميره سعيد تتناك و تصرخ في عماره مصطفي محمود الدور الرابع الشئون اليافطه
+</p>
+
+<div class="stats">
+
+<div class="likes">
+❤️ 18K Likes
+</div>
+
+<div class="views">
+👁️ 510K Views
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- الفيديو الثالث -->
+
+<div class="card">
+
+<video controls>
+<source src="video3.mp4" type="video/mp4">
+</video>
+
+<div class="content">
+
+<h2>
+احبه الشئةن اميره سعيد تتناك من طيزها
+</h2>
+
+<p>
+الشرموطه اميره سعيد اليافطه الشئون عماره بجوار مكتبه كراسه و كافيه بريك 
+</p>
+
+<div class="stats">
+
+<div class="likes">
+❤️ 32K Likes
+</div>
+
+<div class="views">
+👁️ 1.2M Views
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 - كس اميره سعيد
+
+</footer>
+
+</body>
+</html>
